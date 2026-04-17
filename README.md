@@ -173,15 +173,9 @@ streamlit run app/app.py
 
 ### 📊 Dashboard
 
-![Dashboard](images/final_dash<img width="960" height="540" alt="ss3" src="https://github.com/user-attachments/assets/17b18d73-e12d-4af9-bfa7-7bd03185725c" />
-<img width="960" height="540" alt="ss2" src="https://github.com/user-attachments/assets/e2041d42-6c92-4139-86a8-1a79aa2528ab" />
-<img width="960" height="540" alt="ss1" src="https://github.com/user-attachments/assets/c985cb30-4c3c-4523-91a7-3b477f9fecee" />
-board.png)
-
-### 📈 Forecast vs Reorder Point
-
-![Forecast](images/forecast_vs_rop.<img width="960" height="540" alt="ss2" src="https://github.com/user-attachments/assets/d2a989b6-b162-4414-b9cf-ffd5d7d6a793" />
-png)
+<img width="960" height="540" alt="ss1" src="https://github.com/user-attachments/assets/7c3c1745-803a-43f7-82e3-5e5e13b7193a" />
+<img width="960" height="540" alt="ss2" src="https://github.com/user-attachments/assets/57c039e9-2603-42c9-83f5-0b2d4d9ada43" />
+<img width="960" height="540" alt="ss3" src="https://github.com/user-attachments/assets/419906c2-e361-4147-8b5e-941c2b6ca843" />
 
 ---
 
